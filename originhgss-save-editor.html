@@ -475,12 +475,12 @@ header.app-header h1{flex:1 1 auto;min-width:0;margin:0;line-height:1.25}
 #pokemonEditor .grid3{align-items:start}
 #pokemonEditor .move-meta{font-size:12px;line-height:1.45;color:var(--muted);margin-top:4px;white-space:normal}
 #pokemonEditor .ability-desc{font-size:12px;line-height:1.45;color:var(--muted);margin-top:4px;white-space:normal}
-#pokemonEditor .search-select.move-field .search-select-option{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:38px;padding:7px 10px;display:flex;align-items:center}
+#pokemonEditor .search-select.move-field .search-select-option{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:38px;padding:7px 10px}
 #pokemonEditor .search-select.move-field .search-select-list{width:max-content;min-width:100%;max-width:min(92vw,560px)}
 #pokemonEditor .search-select.drop-up .search-select-list{top:auto;bottom:calc(100% + 4px)}
 #pokemonEditor .search-select-input{text-overflow:ellipsis}
 #pokemonEditor .search-select.move-field .search-select-display{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2;padding:0 11px;background:#fff;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-width:0;box-sizing:border-box}
-#pokemonEditor .search-select-option.mv-row,#pokemonEditor .search-select-display.mv-row{display:grid;grid-template-columns:2.4em minmax(2.5em,1fr) 3em 2.2em 4.1em 4.1em;column-gap:10px;align-items:center;font-size:12px;min-width:0}
+#pokemonEditor .search-select.move-field .search-select-option.mv-row,#pokemonEditor .search-select.move-field .search-select-display.mv-row{display:grid;grid-template-columns:2.4em minmax(2.5em,1fr) 3em 2.2em 4.1em 4.1em;column-gap:10px;align-items:center;font-size:12px;min-width:0}
 #pokemonEditor .search-select-option.mv-row{height:38px;padding:7px 10px}
 #pokemonEditor .mv-id{font-size:14px;color:var(--text);font-variant-numeric:tabular-nums;text-align:left;white-space:nowrap}
 #pokemonEditor .mv-name{font-size:14px;color:var(--text);text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
@@ -488,7 +488,7 @@ header.app-header h1{flex:1 1 auto;min-width:0;margin:0;line-height:1.25}
 #pokemonEditor .mv-cell.mv-pow,#pokemonEditor .mv-cell.mv-acc{display:flex;align-items:center;justify-content:flex-start;gap:3px}
 #pokemonEditor .mv-label{color:var(--muted);flex:0 0 auto}
 #pokemonEditor .mv-num{color:var(--text);font-variant-numeric:tabular-nums;flex:0 0 auto;text-align:left}
-@media(max-width:760px){#pokemonEditor .search-select-option.mv-row,#pokemonEditor .search-select-display.mv-row{grid-template-columns:2.1em minmax(2.2em,1fr) 3em 2.1em 3.9em 3.9em;column-gap:8px;font-size:11px}#pokemonEditor .mv-id,#pokemonEditor .mv-name{font-size:13px}}
+@media(max-width:760px){#pokemonEditor .search-select.move-field .search-select-option.mv-row,#pokemonEditor .search-select.move-field .search-select-display.mv-row{grid-template-columns:2.1em minmax(2.2em,1fr) 3em 2.1em 3.9em 3.9em;column-gap:8px;font-size:11px}#pokemonEditor .mv-id,#pokemonEditor .mv-name{font-size:13px}}
 #pokemonEditor .held-row{display:flex;gap:6px;align-items:center;flex-wrap:nowrap}
 #pokemonEditor .held-row>input{flex:1 1 auto;min-width:0;height:42px;min-height:42px;padding:0 11px;line-height:1.4}
 #pokemonEditor .held-row>button{flex:0 0 auto;height:42px;min-height:42px;padding:0 12px;font-size:13px;line-height:1.2;white-space:nowrap;box-sizing:border-box}
